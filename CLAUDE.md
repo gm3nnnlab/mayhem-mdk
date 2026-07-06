@@ -23,7 +23,7 @@ The single most important thing to understand: **a feature is usually two progra
 
 1. A **standalone app** (ARM, `Cortex-M0`, Thumb) — the on-screen UI. Compiled with
    `gcc-arm-none-eabi` into a raw binary blob (`.ppmp`), then converted into a C header
-   (`.h`) containing a `unsigned char <name>[]` array.
+   (`.h`) containing an `unsigned char <name>[]` array.
 2. The **ESP32-S3 firmware** — embeds that header, registers the app with `PPHandler`, and
    implements the "backend" (talking to real hardware, handling custom I2C commands).
 
